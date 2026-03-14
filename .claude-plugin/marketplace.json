@@ -38,6 +38,11 @@
       "name": "sp-global",
       "source": "./partner-built/spglobal",
       "description": "S&P Global - Financial data and analytics skills including company tearsheets, earnings previews, and transaction summaries"
+    },
+    {
+      "name": "quikturn",
+      "repo": "quikturn-sdk/quikturn-claude-plugin",
+      "description": "Company logo search and retrieval for pitch decks, CIMs, teasers, financial presentations, and more."
     }
   ]
 }
